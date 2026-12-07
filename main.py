@@ -4,9 +4,8 @@ Writes the one-sentence office joke to /output/entry.txt.
 """
 
 ENTRY = (
-    "Our open-plan office is built for collaboration, which is why I do my "
-    "real work in a locked bathroom stall with my laptop balanced on the "
-    "toilet paper dispenser."
+    "The printer has been 'warming up' since Tuesday, so I've started "
+    "leaving it offerings of toner and a note that says 'take your time, king.'"
 )
 
 
