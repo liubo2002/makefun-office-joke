@@ -14,7 +14,8 @@ def main() -> None:
     # and the brief's one-sentence rule (single terminal period).
     assert 1 <= len(ENTRY) <= 199, f"entry is {len(ENTRY)} chars, gate allows 1-199"
     assert ENTRY.strip(), "entry must not be only whitespace"
-    assert ENTRY.count(".") == 1 and ENTRY.endswith("."), "entry must be one sentence"
+    # One sentence: a single period, terminal (a closing quote may follow it).
+    assert ENTRY.count(".") == 1 and ENTRY.rstrip("'\"").endswith("."), "entry must be one sentence"
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
 
